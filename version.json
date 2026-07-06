@@ -1,5 +1,5 @@
 {
-  "version": "2.0",
-  "changelog": "- Ahora el mapa tiene modo de alto rendimiento.\n- Corregidos algunos pines.",
+  "version": "3.0",
+  "changelog": "- POIs del mapa (lagos, rios, zonas de cria)\n- Waypoints con nombre y persistentes\n- Medir distancia entre puntos\n- Boton Centrar en mi\n- Rastro de 500 puntos\n- Amigos con nombre en el mapa\n- Brujula grafica\n- Indicador de velocidad\n- Modo claro/oscuro\n- Slider de opacidad\n- Captura del mapa\n- Sonido al llegar a waypoint",
   "url": "https://github.com/ainakicampa200-a11y/mapita/releases/latest/download/MapitaTheIsle.exe"
 }
